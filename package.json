@@ -1,0 +1,27 @@
+{
+  "name": "forge-structural",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "next build --webpack",
+    "dev": "next dev",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@fontsource/barlow": "^5",
+    "@fontsource/barlow-condensed": "^5",
+    "zod": "^4",
+    "@supabase/supabase-js": "^2"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5",
+    "prettier": "^3"
+  }
+}

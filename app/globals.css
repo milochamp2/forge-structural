@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+:root {
+  --background: #f3f2ef;
+  --foreground: #141618;
+  --surface: #fff;
+  --surface-foreground: #141618;
+  --sidebar: #17191b;
+  --sidebar-foreground: #fff;
+  --card: #fff;
+  --card-foreground: #141618;
+  --popup: #fff;
+  --popup-foreground: #141618;
+  --primary: #ff6800;
+  --primary-foreground: #111;
+  --secondary: #232527;
+  --secondary-foreground: #fff;
+  --accent: #ff6800;
+  --accent-foreground: #111;
+  --muted: #e4e3df;
+  --muted-foreground: #56595b;
+  --success: #167447;
+  --success-foreground: #fff;
+  --error: #a52424;
+  --error-foreground: #fff;
+  --warning: #ffb03b;
+  --warning-foreground: #111;
+  --info: #215b82;
+  --info-foreground: #fff;
+  --info-hover: #194765;
+  --info-active: #143950;
+  --border: #d1d0cc;
+  --font-family-base: "Barlow", sans-serif;
+  --font-family-display: "Barlow Condensed", sans-serif;
+  --font-family-monospace: monospace;
+  --font-family-cursive: cursive;
+  --shadow: 0 2px 8px #0001;
+  --shadow-md: 0 6px 18px #0002;
+  --shadow-lg: 0 12px 30px #0002;
+  --shadow-focus: 0 0 0 3px #ff680055;
+  --radius-sm: 2px;
+  --radius: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-full: 999px;
+  --animation-duration-fast: 120ms;
+  --animation-duration-normal: 220ms;
+  --animation-duration-slow: 400ms;
+  --chart-color-1: #ff6800;
+  --chart-color-2: #333;
+  --chart-color-3: #888;
+  --chart-color-4: #bdbdbd;
+  --chart-color-5: #e4e4e4;
+}
+.dark {
+}
