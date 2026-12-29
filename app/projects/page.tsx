@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import s from "./projects.module.css";
 const sets = [
@@ -111,8 +112,10 @@ export default function Projects() {
             className={s.cover}
             onClick={() => setActive({ group, index: 0 })}
           >
-            <img
-              loading="lazy"
+            <Image
+              width={1600}
+              height={1200}
+              sizes="(max-width: 1500px) 86vw, 1290px"
               src={g.images[0]}
               alt={g.title + " site photograph"}
             />
@@ -125,8 +128,10 @@ export default function Projects() {
                 onClick={() => setActive({ group, index })}
                 aria-label={"Open site photograph " + (index + 1)}
               >
-                <img
-                  loading="lazy"
+                <Image
+                  width={640}
+                  height={480}
+                  sizes="(max-width: 700px) 43vw, 320px"
                   src={url}
                   alt={g.title + ", view " + (index + 1)}
                 />
@@ -167,7 +172,12 @@ export default function Projects() {
             ‹
           </button>
           <figure onClick={(e) => e.stopPropagation()}>
-            <img
+            <Image
+              key={images[active.index]}
+              width={1600}
+              height={1200}
+              sizes="85vw"
+              loading="eager"
               src={images[active.index]}
               alt={
                 sets[active.group].title + " photograph " + (active.index + 1)

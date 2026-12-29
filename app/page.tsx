@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { uploadPlan } from "./uploadPlan";
 import { planFileRules } from "./planFileRules";
@@ -129,7 +130,10 @@ export default function Home() {
       </section>
       <section id="about" className={s.split}>
         <div className={s.workshop}>
-          <img
+          <Image
+            width={1672}
+            height={941}
+            sizes="(max-width: 850px) 100vw, 50vw"
             src="/images/04200cc5-dc60-49df-a230-353f05d422c1-forge-workshop-concept.png"
             alt="Proposed Forge Structural workshop layout"
           />
@@ -191,7 +195,13 @@ export default function Home() {
             ],
           ].map(([name, img]) => (
             <Link key={name} href="/projects">
-              <img src={img} alt={name + " site photograph"} loading="lazy" />
+              <Image
+                src={img}
+                alt={name + " site photograph"}
+                width={800}
+                height={600}
+                sizes="(max-width: 600px) 86vw, 29vw"
+              />
               <span>{name} ↗</span>
             </Link>
           ))}
